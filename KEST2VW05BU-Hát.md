@@ -1,0 +1,1 @@
+Þetta er Windows-verkefnið mitt í KEST2VW05BU-Hát.
